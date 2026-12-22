@@ -274,6 +274,13 @@ footer{padding-block:clamp(36px,4.5vw,60px) 28px}
 .deco-mains{position:absolute;right:calc(var(--pad) + 6px);top:clamp(14px,2vw,30px);width:clamp(150px,14vw,210px);opacity:.9;pointer-events:none}
 @media (max-width:1050px){.deco-mains{display:none}}
 @media (max-width:560px){.marque-texte{height:34px}.marque-claire{height:24px}}
+
+.bloc-marque{display:inline-flex;flex-direction:column;align-items:flex-end;line-height:1}
+.bloc-marque .studio{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.42em;margin-right:-.42em;font-size:.62rem;color:var(--ink);margin-top:4px}
+.bloc-clair .studio{color:var(--bg);font-size:.5rem;margin-top:3px}
+.bloc-pied{margin-bottom:8px}.bloc-pied .marque-pied{margin-bottom:0}.bloc-pied .studio{font-size:.7rem;margin-top:5px}
+.bande .bloc-marque{text-transform:none}
+@media (max-width:560px){.bloc-marque .studio{font-size:.52rem;margin-top:3px}}
 </style>
 </head>
 <body>
@@ -312,7 +319,7 @@ footer{padding-block:clamp(36px,4.5vw,60px) 28px}
 
 <div class="site">
 <header class="nav">
-  <a class="logo" href="#top" aria-label="In Good Hands Studio, accueil"><span class="marque marque-texte"></span></a>
+  <a class="logo" href="#top" aria-label="In Good Hands Studio, accueil"><span class="bloc-marque"><span class="marque marque-texte"></span><span class="studio">Studio</span></span></a>
   <nav aria-label="Menu"><a href="#soins">Les soins</a><a href="#talents">Les talents</a><a href="#lieu">Le lieu</a><a href="#pros">Vous êtes pro</a></nav>
   <a class="btn dark small" href="#soins"><span class="long">Réserver un soin</span><span class="court">Réserver</span></a>
 </header>
@@ -382,7 +389,7 @@ footer{padding-block:clamp(36px,4.5vw,60px) 28px}
 
 <!-- 5. PROS -->
 <div class="sombre" id="pros">
-  <div class="bande"><span><span class="surl">Vous êtes pro&nbsp;?</span></span><span class="marque marque-texte marque-claire" role="img" aria-label="In Good Hands"></span><span>Visite et essai</span></div>
+  <div class="bande"><span><span class="surl">Vous êtes pro&nbsp;?</span></span><span class="bloc-marque bloc-clair" role="img" aria-label="In Good Hands Studio"><span class="marque marque-texte marque-claire"></span><span class="studio">Studio</span></span><span>Visite et essai</span></div>
   <div class="pros">
     <div>
       <h2>Votre talent, vos clientes, votre <span class="surl">liberté</span></h2>
@@ -419,7 +426,7 @@ footer{padding-block:clamp(36px,4.5vw,60px) 28px}
     <a class="btn dark" href="#soins">Réserver un soin <span class="fl">→</span></a>
   </div>
   <div class="cols">
-    <div><span class="marque marque-full marque-pied" role="img" aria-label="In Good Hands Studio"></span><p>Le studio de beauté des talents indépendants de <span class="nw">Clermont-Ferrand</span>.</p></div>
+    <div><span class="bloc-marque bloc-pied" role="img" aria-label="In Good Hands Studio"><span class="marque marque-full marque-pied"></span><span class="studio">Studio</span></span><p>Le studio de beauté des talents indépendants de <span class="nw">Clermont-Ferrand</span>.</p></div>
     <div><b>Venir</b><p>43 avenue de la Margeride<br>63000 <span class="nw">Clermont-Ferrand</span></p></div>
     <div><b>Horaires</b><p>Lundi – samedi, 8 h – 21 h</p></div>
     <div><b>Suivre</b><p>Instagram @juneforyou63</p></div>
