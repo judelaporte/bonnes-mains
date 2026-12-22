@@ -235,6 +235,32 @@ dialog::backdrop{background:rgba(20,15,20,.55)}
 .choix a img{width:52px;height:52px;border-radius:50%;object-fit:cover}
 .choix a b{display:block;font-family:var(--display)}
 .choix a span{font-size:.85rem;color:var(--muted)}
+
+/* ---------- version compacte : une section = environ un écran ---------- */
+section{padding-block:clamp(40px,5vw,76px)}
+h1{font-size:clamp(2.5rem,5.4vw,5rem)}
+h2{font-size:clamp(1.8rem,3.1vw,2.9rem)}
+.kicker{margin-bottom:12px}
+.hero{padding-top:clamp(28px,3.6vw,52px)}
+.hero .lead{margin-top:14px;max-width:62ch}
+.hero .cta{margin-top:22px}
+.hero .infos{margin-top:16px}
+.visages{margin-top:clamp(24px,3vw,40px)}
+.visages figure{aspect-ratio:3/3.2}
+.visages figure:nth-child(1),.visages figure:nth-child(5){aspect-ratio:3/2.6}
+.visages figure:nth-child(3){aspect-ratio:3/3.6}
+.ruban{margin-top:32px;padding:10px 0}
+.tete{margin-bottom:20px}
+.soin{min-height:0}
+.soin .txt{gap:14px;padding:clamp(20px,2.8vw,40px)}
+.soin li{padding:10px 0;font-size:1rem}
+.talent .img{aspect-ratio:1/1}
+.lieu .ph{aspect-ratio:16/11}
+.sombre{padding:clamp(28px,4vw,60px)}
+.bande{margin-bottom:clamp(20px,2.6vw,36px)}
+footer{padding-block:clamp(36px,4.5vw,60px) 28px}
+.fin{padding-bottom:28px}
+@media (max-width:700px){.visages figure,.visages figure:nth-child(n){aspect-ratio:3/3.6}}
 </style>
 </head>
 <body>
