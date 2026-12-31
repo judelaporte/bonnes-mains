@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carte cadeau · In Good Hands Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="client" data-r="">
+<div class="essai"><div class="w"><b>Maquette</b><span>Photos, prix et horaires provisoires</span></div></div>
+<header class="h"><div class="w">
+ <a class="logo" href="index.html" aria-label="In Good Hands Studio, accueil"><span class="logoD"></span></a>
+ 
+ <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+ <nav id="menu"><a href="index.html#soins">Les prestations</a><a href="pros.html">Les talents</a><a href="le-studio.html">Le studio</a><a href="carte-cadeau.html" aria-current="page">Carte cadeau</a></nav>
+ <a class="btn haut" href="reserver.html">Réserver</a>
+</div></header>
+<main>
+<div class="w"><button type="button" class="retour" data-retour>← Retour</button></div>
+<div class="w page-titre"><span class="m">Carte cadeau</span><h1 style="margin-top:14px">Offrez un moment <em>chez nos 14 pros.</em></h1><p>Valable un an, chez tous les pros du studio, pour n'importe quel soin.</p></div>
+<section style="padding-top:0"><div class="w g2" style="gap:clamp(24px,5vw,64px);align-items:start">
+ <div style="position:sticky;top:100px;display:grid;gap:14px">
+  <div class="cc"><span class="logoD"></span><div><div class="mt" id="cc-mt">50 €</div><p id="cc-pour">Pour vous · valable chez les 14 pros du studio</p></div></div>
+  <p class="muted" style="font-size:14px">Envoyée par e-mail au moment choisi, à imprimer ou à montrer sur le téléphone.</p>
+ </div>
+ <form class="f" id="cc-form">
+  <div><b style="display:block;margin-bottom:8px">Le montant</b><div class="montants" id="montants"><button type="button" data-v="30">30 €</button><button type="button" data-v="50" aria-pressed="true">50 €</button><button type="button" data-v="80">80 €</button><button type="button" data-v="100">100 €</button></div></div>
+  <div class="deux"><label>Pour<input id="cc-dest" placeholder="Prénom de la personne"></label><label>De la part de<input id="cc-de" placeholder="Votre prénom"></label></div>
+  <label>E-mail de la personne<input id="cc-mail" type="email" placeholder="prenom@exemple.fr"></label>
+  <label>Un petit mot<textarea id="cc-mot" placeholder="Joyeux anniversaire !"></textarea></label>
+  <button class="btn" type="submit" id="cc-payer">Payer 50 €</button>
+  <div class="merci" id="cc-merci"><h3>C'est prêt.</h3><p class="muted" style="margin-top:6px">Dans le vrai site, la carte part par e-mail après le paiement. Ici, c'est une maquette : rien n'est payé ni envoyé.</p></div>
+ </form>
+</div></section>
+</main>
+<footer class="pied"><div class="w">
+ <div class="haut"><span class="logoD"></span></div>
+ <div class="cols">
+   <div><b class="m">Venir</b><p>43 avenue de la Margeride<br>63000 Clermont-Ferrand</p></div>
+   <div><b class="m">Horaires</b><p>7 j/7, 8 h – 21 h</p><p style="margin-top:10px"><a href="tel:+33473000000">04 73 00 00 00</a></p><p style="margin-top:6px">Instagram : @ingoodhandsstudio</p></div>
+   <div><b class="m">Le site</b><a href="index.html#soins">Les prestations</a><a href="pros.html">Les talents</a><a href="concept.html">Le concept</a><a href="le-studio.html">Le studio</a><a href="carte-cadeau.html">Carte cadeau</a><a href="questions.html">Questions</a><a href="pro/formations.html">Organiser un événement</a></div>
+   <div><b class="m">Vous êtes pro ?</b><p style="color:#C9C2B8;margin-bottom:10px">Louez un poste au studio, à l'heure, à la journée ou au mois.</p><a class="pro-lien" href="pro/index.html">Je suis PRO →</a></div>
+ </div>
+ <p class="mention">Maquette · photos du lieu générées par IA ; portraits, prix, bios, notes, avis, galeries, disponibilités et horaires d'exemple.</p>
+</div></footer>
+<a class="jsp petite" id="jsp" href="pro/index.html"><span><b>Je suis PRO</b><small>Louer un poste au studio</small></span><span class="fl" aria-hidden="true">→</span></a>
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
